@@ -1,1 +1,16 @@
-{"name":"Dear bb. — 被爱着的小世界","short_name":"Dear bb.","description":"Made with love, rooted in grace.","start_url":"./","scope":"./","display":"standalone","background_color":"#faf6ef","theme_color":"#faf6ef","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#faf6ef",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "name": "dear. kui",
+  "short_name": "dear. kui"
+}
